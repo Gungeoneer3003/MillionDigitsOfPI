@@ -1,0 +1,34 @@
+This program will test the speed of certain algorithms to calculate 1 million digits of pi.
+The following algorithms will be tested:
+		1. Chudnovsky Algorithm
+		2. Gauss Legendre Algorithm
+		3. Bailey-Borwein-Plouffe (BBP) Formula
+		4. Ramanujan's Series
+Note: Ramanujan's Series allows for 7.75 digits per term instead of 8 digits due to failure during lower testing.
+
+
+Now Testing: Chudnovsky Algorithm
+Computing...    success
+Execution time: 02:20           140.22000 minutes               8413.20000 seconds
+Verifying...     Verified up to position 1000000         Success
+
+
+Now Testing: Gauss Legendre Algorithm
+Computing...    success
+Execution time: 00:00            0.02120 minutes                 1.27200 seconds
+Verifying...     Verified up to position 1000000         Success
+
+
+Now Testing: Bailey-Borwein-Plouffe (BBP) Formula
+Computing...    success
+Execution time: 17:06            1025.71253 minutes              61542.75200 seconds
+Verifying...     Verified up to position 1000000         Success
+
+
+Now Testing: Ramanujan's Series
+Computing...    success
+Execution time: 02:27            147.03527 minutes               8822.11600 seconds
+Verifying...     Verified up to position 1000000         Success
+
+
+All tests complete, now concluding program.
